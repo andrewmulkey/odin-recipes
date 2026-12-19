@@ -1,0 +1,3 @@
+The current project that I am going to be working on is a website that has recipes on it.
+At this beginning stage of the project I have gained a basic understanding of how to write HTML and will be using those elements to put together different pages with organized recipes, paragraphs, lists, etc. 
+By the end I will have demonstrated improved skill in the setup and structure of an HTML file, creating webpages, links, lists, adding images, and file structure for a website.
